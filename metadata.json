@@ -1,0 +1,6 @@
+{
+  "name": "Harborview Care",
+  "description": "Online doctor appointment system with doctor and patient registration, live slot booking, availability management, and appointment history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-canvas: #F6F8FA;
+  --color-surface: #FFFFFF;
+  --color-surface-muted: #EEF2F5;
+  --color-line: #E1E7EC;
+  --color-line-strong: #CBD5DC;
+  --color-ink: #0F2933;
+  --color-ink-secondary: #485F69;
+  --color-ink-muted: #6E828B;
+  --color-teal: #0B6B6B;
+  --color-teal-hover: #085454;
+  --color-teal-soft: #EAF4F4;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    color: var(--color-ink);
+    background-color: var(--color-canvas);
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+  }
+
+  button, a, input, select, textarea {
+    outline-color: var(--color-teal);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  #printable-visit-summary,
+  #printable-visit-summary * {
+    visibility: visible;
+  }
+  #printable-visit-summary {
+    position: fixed;
+    inset: 0;
+    background: white;
+    padding: 32px;
+    border: none;
+    box-shadow: none;
+  }
+}
